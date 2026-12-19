@@ -1,0 +1,19 @@
+{
+  "name": "وادي النيل للأدوات الصحية ومواسير البلاستيك",
+  "short_name": "وادي النيل",
+  "description": "متجر شركة وادي النيل للأدوات الصحية ومواسير البلاستيك — مواسير GM PPR، خلاطات، أطقم حمامات، وبانيوهات",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F6F6F8",
+  "theme_color": "#082F49",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "./logo-wadi-elnile.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
